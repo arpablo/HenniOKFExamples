@@ -1,9 +1,10 @@
 # Examples in other formats
 
-| Folder | Content |
-| --- | --- |
-| `ObsidianVault/` | a vault for Obsidian on the Zettelkasten principle of Niklas Luhmann, with the same notes in German and in English |
+`ObsidianVault/` holds demo vaults for Obsidian. Each folder in it is a
+vault of its own.
 
-Open the folder `ObsidianVault` itself as a vault. The entry note is
-`Start` in German and `Home` in English. Every literature note says how
-far its source was checked.
+| Vault | Content |
+| --- | --- |
+| `ObsidianVault/Zettelkasten/` | notes on the Zettelkasten principle of Niklas Luhmann, themselves a small Zettelkasten. The entry note is `Home` |
+
+Open the folder of a vault in Obsidian, not `ObsidianVault` itself.

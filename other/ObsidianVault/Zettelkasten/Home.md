@@ -1,11 +1,11 @@
 ---
 type: Overview
-description: "Entry to the English notes on Niklas Luhmann's Zettelkasten principle."
+description: "Entry to the notes on Niklas Luhmann's Zettelkasten principle."
 tags: [overview]
 created: 2026-12-26
 ---
 
-These notes explain the Zettelkasten principle of Niklas Luhmann and are a small Zettelkasten themselves. *Zettelkasten* is German for slip box. Every permanent note holds one thought. The links show how the thoughts connect. German version: [[Start]].
+These notes explain the Zettelkasten principle of Niklas Luhmann and are a small Zettelkasten themselves. *Zettelkasten* is German for slip box. Every permanent note holds one thought. The links show how the thoughts connect.
 
 > [!tip] Where to begin?
 > With [[1 A slip box is a tool for thinking and not an archive|A slip box is a tool for thinking and not an archive]]. The links lead on from there. If you prefer to look up a keyword, use the [[Keyword register]].
@@ -66,9 +66,9 @@ These notes explain the Zettelkasten principle of Niklas Luhmann and are a small
 
 ## How the notes are built
 
-- **Permanent notes** carry branching numbers after Luhmann's pattern. 3a connects to 3, and 3a1 to 3a. The numbers are the same as in the German notes.
+- **Permanent notes** carry branching numbers after Luhmann's pattern. 3a connects to 3, and 3a1 to 3a.
 - **Literature notes** are named after author and year. “What was checked” says whether the original or only another source was available.
 - **Quotations** from German sources are translated by Claude. The literature notes give the German wording of the most important ones.
-- **Templates** for both types are in the folder Vorlagen, next to the German ones.
+- **Templates** for both types are in the folder Templates.
 
 Claude wrote these notes. By this principle they become your own thoughts only when you [[5a Rewording is better than copying|reword]] them, contradict them and link them to notes of your own.

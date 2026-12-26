@@ -1,10 +1,8 @@
 {
-  "search": "-path:Vorlagen",
+  "search": "-path:Templates",
   "showOrphans": true,
   "showArrow": true,
   "colorGroups": [
-    { "query": "path:\"Permanente Notizen\"", "color": { "a": 1, "rgb": 3900150 } },
-    { "query": "path:Literaturnotizen", "color": { "a": 1, "rgb": 15381256 } },
     { "query": "path:\"Permanent notes\"", "color": { "a": 1, "rgb": 3900150 } },
     { "query": "path:\"Literature notes\"", "color": { "a": 1, "rgb": 15381256 } }
   ]
