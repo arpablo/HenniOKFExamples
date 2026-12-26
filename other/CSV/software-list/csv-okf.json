@@ -1,0 +1,48 @@
+{
+  "table": { "file": "software.csv", "lists": ";" },
+  "bundle": {
+    "title": "Our Software",
+    "description": "Every tool the company uses, what it is for, who looks after it and what replaced the old ones."
+  },
+  "title": "name",
+  "folder": "category",
+  "types": { "default": "Software" },
+  "tags": ["category", "status"],
+  "description": { "columns": ["purpose"] },
+  "resource": ["website"],
+  "body": {
+    "text": ["notes"],
+    "facts": ["owner", "used_with", "last_reviewed", "website"]
+  },
+  "links": ["used_with"],
+  "maps": [
+    {
+      "title": "Software by task",
+      "description": "What to use for which kind of work.",
+      "groupBy": "category"
+    },
+    {
+      "title": "Software by owner",
+      "description": "Whom to ask about a tool.",
+      "groupBy": "owner"
+    }
+  ],
+  "modified": ["last_reviewed"],
+  "provenance": {
+    "author": "team:it",
+    "actors": {
+      "Anna Miller": "human:anna.miller",
+      "Ben Carter": "human:ben.carter",
+      "Chloe Evans": "human:chloe.evans",
+      "David Kim": "human:david.kim",
+      "Emma Scott": "human:emma.scott",
+      "Frank Lopez": "human:frank.lopez",
+      "Grace Hall": "human:grace.hall"
+    },
+    "verifiedBy": ["owner"],
+    "verifiedAt": ["last_reviewed"],
+    "status": ["status"],
+    "statusMap": { "active": "stable", "trial": "draft", "retired": "deprecated" },
+    "supersededBy": ["replaced_by"]
+  }
+}

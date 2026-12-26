@@ -8,3 +8,22 @@ vault of its own.
 | `ObsidianVault/Zettelkasten/` | notes on the Zettelkasten principle of Niklas Luhmann, themselves a small Zettelkasten. The entry note is `Home` |
 
 Open the folder of a vault in Obsidian, not `ObsidianVault` itself.
+
+`CSV/` holds tables. Each folder in it is a source for the converter
+`apps/csv-okf` of the OKF Viewer, with the table and the file `csv-okf.json`,
+which says what the columns mean.
+
+| Folder | Content |
+| --- | --- |
+| `CSV/software-list/` | the software list of an invented company with 26 tools. It says what each tool is for, who looks after it, when it was last reviewed and what replaced it |
+
+Run this in a clone of the
+[OKF Viewer](https://github.com/arpablo/HenniOKFMono) to turn the list into
+a bundle.
+
+```bash
+npm run csv -- publish --source <path>/other/CSV/software-list --target <empty-folder>
+```
+
+The products in the list exist. The company, its people, the dates of the
+reviews and the notes on the use are invented.
