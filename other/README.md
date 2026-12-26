@@ -9,6 +9,10 @@ vault of its own.
 
 Open the folder of a vault in Obsidian, not `ObsidianVault` itself.
 
+The file `obsidian-okf.json` in a vault is for the converter
+`apps/obsidian-okf` of the OKF Viewer. It makes `Home` the map of the bundle
+and leaves out the templates.
+
 `CSV/` holds tables. Each folder in it is a source for the converter
 `apps/csv-okf` of the OKF Viewer, with the table and the file `csv-okf.json`,
 which says what the columns mean.
