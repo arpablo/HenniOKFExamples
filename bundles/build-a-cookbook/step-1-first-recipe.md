@@ -3,12 +3,21 @@ type: Tutorial
 title: "Step 1, the first recipe"
 description: "Create the bundle with one recipe, its photo, its list of ingredients and its method in numbered steps."
 tags: [recipe, tutorial]
-generated: { by: claude-code/2.1.358, at: "2026-12-28T10:43:00Z" }
+generated: { by: claude-code/2.1.358, at: "2026-12-28T12:00:00Z" }
 ---
+
+At the end of this step you have a complete bundle with a single recipe. It has a cover, a list and one page.
 
 # Create the folders
 
 Make a folder `my-cookbook`, and in it the folders `recipes` and `images/recipes`. Use lowercase letters and hyphens in every name, because the names become part of the web address.
+
+```text
+my-cookbook/
+  recipes/
+  images/
+    recipes/
+```
 
 # Write the cover
 
@@ -28,6 +37,15 @@ license: CC-BY-4.0
 
 * [Recipes](recipes/index.md) - Everything we cook, from starters to desserts.
 ```
+
+| Line | What it says |
+| --- | --- |
+| `okf_version` | the version of OKF you follow. The quotes keep it a text and not a number |
+| `title` | the name of the cookbook |
+| `description` | one sentence for the list of all bundles |
+| `license` | what others may do with it. CC-BY-4.0 lets them use it when they name you |
+
+Below stands what a reader sees first. Each line of the list has a link and, after the hyphen, a few words about what waits there.
 
 Each folder with pages has an `index.md` too. It has no front matter, only a title and the list of its pages.
 
@@ -97,6 +115,22 @@ Five ingredients and salt make this dish. The sauce comes from egg yolk, cheese 
 
 ![The recipe as a page in the OKF Viewer, with its photo and the facts](images/step-1-recipe.png)
 
+# The marks in the text
+
+These few marks are all the Markdown a recipe needs.
+
+| You write | You get |
+| --- | --- |
+| `# Method` | a heading. Two of the signs make a smaller one |
+| `* 400 g spaghetti` | a point in a list |
+| `1. Bring the water to the boil.` | a numbered step |
+| `**No guanciale?**` | bold text |
+| `![Text](path.jpg)` | a picture. The text is for people who cannot see it |
+| `[Text](path.md)` | a link to another page |
+| `\| Serves \| 4 \|` | a row of a table |
+
+Leave an empty line between a heading, a paragraph and a list. Without it some programs run them together.
+
 # Why it is built like this
 
 * **The front matter** has a `type`, a `title`, a `description` and `tags`. OKF requires only the `type`. The description appears in lists and search results, so it should make sense without the page.
@@ -107,5 +141,37 @@ Five ingredients and salt make this dish. The sauce comes from egg yolk, cheese 
 * **Good to know** takes everything that would interrupt the cooking, such as what to do when an ingredient is missing.
 
 The headings are the same in every recipe. Readers find their place at once, and so does a program or an AI agent that reads the bundle.
+
+# A good step and a weak one
+
+The method is the part that is worth the most care. Compare these two.
+
+| Weak | Good |
+| --- | --- |
+| Fry the guanciale. | Put the strips into the cold frying pan and let the fat melt over medium heat for 8 to 10 minutes, until they are crisp. |
+| Add the egg. | Take the pan off the heat first, or the egg turns into scrambled egg. |
+
+The good one names the vessel, the heat, the time and the sign. If a step can go wrong, it also says why.
+
+# What you have now
+
+```text
+my-cookbook/
+  index.md
+  recipes/
+    index.md
+    spaghetti-alla-carbonara.md
+  images/
+    recipes/
+      spaghetti-alla-carbonara.jpg
+```
+
+This is a valid bundle. If you want to see it as a website right away, jump to [step 7](step-7-check-and-share.md#look-at-it) and come back.
+
+# What easily goes wrong
+
+* **The front matter shows up as text.** The three dashes must be the very first line of the file, with nothing above them.
+* **The title breaks the page.** Put a title or a description in quotes when it contains a colon.
+* **The photo is missing.** The path starts at the file of the recipe. `../` leaves the folder `recipes`, and `images/recipes/` leads on from there.
 
 Next comes [step 2](step-2-ingredients.md), which turns the ingredients into pages.

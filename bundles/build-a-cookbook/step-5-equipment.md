@@ -3,8 +3,10 @@ type: Tutorial
 title: "Step 5, pages for the equipment"
 description: "Add knives, the mortar and machines as concepts, and link them from the recipe."
 tags: [equipment, links, tutorial]
-generated: { by: claude-code/2.1.358, at: "2026-12-28T10:43:00Z" }
+generated: { by: claude-code/2.1.358, at: "2026-12-28T12:00:00Z" }
 ---
+
+At the end of this step the recipe also links its tools, and the cookbook has all its kinds of pages.
 
 # The same idea again
 
@@ -98,7 +100,7 @@ The last line of the cover, `my-cookbook/index.md`, leads there.
 
 Add the section Equipment to your form from [step 3](step-3-more-recipes.md), so that the next recipe has it from the start.
 
-# What you have now
+# How it looks from above
 
 ![The graph of the recipe, with its ingredients, its equipment and the maps around it](images/step-5-graph.png)
 
@@ -167,4 +169,9 @@ Five ingredients and salt make this dish. The sauce comes from egg yolk, cheese 
 * The egg in the sauce is only warmed, not cooked through. Use very fresh eggs, and choose another dish for small children, pregnant women and people with a weak immune system.
 ```
 
-[Step 6](step-6-check-and-share.md) checks the bundle and brings it to other people.
+# What easily goes wrong
+
+* **Every spoon gets a page.** Ask whether there is something to say about it. If not, leave it a word.
+* **The recipe explains the tool.** How to clean a mortar belongs on its page, and only once.
+
+You now have many pages that hang together. [Step 6](step-6-a-path.md) lays a path through them.
