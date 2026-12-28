@@ -3,8 +3,10 @@ type: Tutorial
 title: "Step 3, more recipes"
 description: "Turn the first recipe into a form, fill it for every other dish, and let an AI assistant help."
 tags: [recipe, template, ai, tutorial]
-generated: { by: claude-code/2.1.358, at: "2026-12-28T10:43:00Z" }
+generated: { by: claude-code/2.1.358, at: "2026-12-28T12:00:00Z" }
 ---
+
+At the end of this step you have a form that turns any recipe into a page, and a way to let an AI assistant do the typing.
 
 # Copy the form
 
@@ -49,6 +51,37 @@ tags: [<country>, <season or all-year>, <course>, <two or three words more>]
 
 When the ingredients fall into groups, give each group a heading of the second level, such as `## For the dough`. The [pizza of the finished cookbook](https://github.com/arpablo/HenniOKFExamples/blob/main/bundles/my-cookbook/recipes/pizza-margherita.md) shows it.
 
+# From a card to a page
+
+Imagine this card in the box of your grandmother.
+
+> Potato soup, enough for 4. 800 g potatoes, 2 carrots, 1 leek, an onion, butter, stock, bay leaf. Cook till soft, blend some of it, not too long! Cream, nutmeg, parsley on top.
+
+It is short, because she knew the rest. The page has to say it. This is where each part goes in the [potato soup of the finished cookbook](https://github.com/arpablo/HenniOKFExamples/blob/main/bundles/my-cookbook/recipes/potato-soup.md).
+
+| On the card | On the page |
+| --- | --- |
+| enough for 4 | At a glance, in the row Serves |
+| 800 g potatoes | Ingredients, with a link, and with the kind of potato: floury |
+| cook till soft | a step with time and sign: 20 minutes, until the potatoes fall apart when you press them |
+| not too long! | the same step with its reason, because potatoes turn gluey when they are blended for too long |
+| nothing about the season | the tags `autumn` and `winter`, which you add |
+
+What the card leaves out, you have to find out by cooking or by asking. Do not guess amounts.
+
+# Keep your tags in order
+
+Tags only help when each one is written the same way everywhere. Decide on the words now, while you have few recipes.
+
+| Question | Words |
+| --- | --- |
+| Which country? | `italy`, `germany`, `france` |
+| Which season? | `spring`, `summer`, `autumn`, `winter`, `all-year` |
+| Which course? | `starter`, `soup`, `salad`, `main-course`, `dessert` |
+| Who can eat it? | `vegetarian`, `vegan` |
+
+If one page says `italy` and the next `italian`, a filter finds only half of them.
+
 # What to do for each recipe
 
 1. Write the page in `recipes/`.
@@ -89,5 +122,11 @@ verified:
 ```
 
 `generated` names the author or the tool. `verified` comes later, when somebody has really cooked the dish. The viewer shows a badge for it, and your guests know which recipes have been tried. The recipes of the finished cookbook were written by an AI assistant and carry only the first line.
+
+# What easily goes wrong
+
+* **You begin with fifty recipes.** Write three first and look at them side by side. A change to the form is quick with three pages.
+* **The recipe is there, but nobody finds it.** Its line in `recipes/index.md` is missing.
+* **An ingredient has no page yet.** Leave the link in. The check in [step 7](step-7-check-and-share.md) lists all of them later.
 
 With a few recipes in the book, you need ways to find them. That is [step 4](step-4-maps.md).

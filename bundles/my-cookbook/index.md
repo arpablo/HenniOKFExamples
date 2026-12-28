@@ -14,7 +14,7 @@ Twenty dishes, 76 ingredients and 26 kitchen tools. Pick a dish by its [country]
 
 # In this book
 
-* [Maps](maps/index.md) - Recipes by origin, season, course and time, menus for guests, and all ingredients and tools by kind.
+* [Maps](maps/index.md) - Recipes by origin, season, course and time, menus for guests, a path to your first carbonara, and all ingredients and tools by kind.
 * [Recipes](recipes/index.md) - Ingredients, equipment and the method in numbered steps.
 * [Ingredients](ingredients/index.md) - How to choose, store and replace them.
 * [Equipment](equipment/index.md) - What each tool is good for and how to use it.
