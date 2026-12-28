@@ -3,6 +3,7 @@ okf_version: "0.3"
 title: My Cookbook
 description: Twenty recipes from twelve countries, with a page for every ingredient and every kitchen tool, and maps by origin, season, course and time.
 license: CC-BY-4.0
+x-okf-viewer-layout: cookbook
 ---
 
 # My Cookbook
