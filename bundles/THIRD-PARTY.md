@@ -63,3 +63,10 @@ The texts of `my-virtual-gallery` were written for this repository. Its
 134 images come from Wikimedia Commons, each under its own licence or in
 the public domain. The page `image-credits.md` of the bundle names the
 author, the licence and the source of every one.
+
+## The cookbook
+
+The folders `my-cookbook/` and `build-a-cookbook/` were written for this
+repository and are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0). Their photos were made for them with an
+AI image generator, and the screenshots show the OKF Viewer.
