@@ -70,3 +70,8 @@ The folders `my-cookbook/` and `build-a-cookbook/` were written for this
 repository and are licensed under the Creative Commons Attribution 4.0
 International License (CC BY 4.0). Their photos were made for them with an
 AI image generator, and the screenshots show the OKF Viewer.
+
+## The vocabulary
+
+The folder `my-vocabulary/` was written for this repository and is licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).

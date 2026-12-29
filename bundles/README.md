@@ -18,6 +18,7 @@ and are conformant.
 | `okf-review-skills/` | "Skills for OKF bundles": four skills for an agent, each a concept of the type `OKF-Skill`. One writes or extends a bundle, three review one against OKF 0.3, against the OKF Structured Concept Profile and against a set of writing rules. A concept of the type `OKF-Plugin` names two of the reviews, and a guide says how to use them. The viewer offers them as plugins for Claude Code and Codex at `/plugins` | CC BY 4.0 |
 | `my-virtual-gallery/` | "My Virtual Gallery": the most famous paintings since 1500 with their painters, styles and museums, six pages on the art market and two maps, a history of painting and paintings as investments | texts CC BY 4.0, each image its own licence (`image-credits.md` in the bundle) |
 | `my-cookbook/` | "My Cookbook": twenty recipes from twelve countries, a page for each of the 76 ingredients and 26 kitchen tools, and nine maps, such as recipes by origin, by season and by time, and a path to a first carbonara | CC BY 4.0 |
+| `my-vocabulary/` | "My Vocabulary": what the types and tags of these bundles mean and which other names they have, 27 types and 76 tags, to be chosen as the shared vocabulary of a library | CC BY 4.0 |
 | `build-a-cookbook/` | "Build a cookbook": a tutorial that explains OKF and what it gives its readers, builds such a bundle in seven steps with one recipe as its example, and has a map as the path through it | CC BY 4.0 |
 
 Where they come from and what was changed is in
