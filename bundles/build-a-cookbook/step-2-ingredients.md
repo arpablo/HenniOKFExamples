@@ -3,7 +3,7 @@ type: Tutorial
 title: "Step 2, a page for every ingredient"
 description: "Turn the ingredients into concepts of their own and link them from the recipe."
 tags: [ingredients, links, tutorial]
-generated: { by: claude-code/2.1.358, at: "2026-12-28T12:00:00Z" }
+generated: { by: claude-code/2.1.358, at: "2026-12-29T10:45:00Z" }
 ---
 
 At the end of this step every ingredient of the recipe is a link, and you can find each recipe that uses an ingredient.
@@ -111,7 +111,7 @@ Only the list of ingredients changes. Each name becomes a link, and the amount s
 
 You may want to write a list of recipes on the page of guanciale. Do not. You would have to change it with every new recipe, and one day you would forget it.
 
-The link from the recipe is enough. The viewer turns it around. Open an ingredient, then **Page details** and **Connections**, and you see every page that links to it.
+The link from the recipe is enough. The viewer turns it around. Open an ingredient, then **Page details** and **Connections**, and under **Link here** you see every page that links to it.
 
 ![The page of guanciale with its page details, where the recipe that uses it is named](images/step-2-connections.png)
 
