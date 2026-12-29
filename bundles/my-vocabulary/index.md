@@ -7,7 +7,7 @@ license: CC-BY-4.0
 
 # My Vocabulary
 
-One place that says what a type or a tag means. 26 types and 76 tags have a page here, each with a sentence that explains it and with its other names. An admin of the OKF Viewer can choose this bundle as the shared vocabulary of the library. A click on an other name then finds the same pages as a click on the name itself.
+One place that says what a type or a tag means. 27 types and 76 tags have a page here, each with a sentence that explains it and with its other names. An admin of the OKF Viewer can choose this bundle as the shared vocabulary of the library. A click on an other name then finds the same pages as a click on the name itself.
 
 # What is here
 

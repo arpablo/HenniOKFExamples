@@ -15,6 +15,7 @@ What a page is. Every page has exactly one type.
 * [Metric](metric.md) - A number that is calculated the same way every time, with its rule.
 * [Museum](museum.md) - A house that collects art and shows it to the public.
 * [Note](note.md) - A short record of one thought or one fact.
+* [Overview](overview.md) - A page that shows a whole subject at a glance, without explaining how to do it.
 * [Painter](painter.md) - A person who paints, with their life and their works.
 * [Painting](painting.md) - One painted work, with its painter, date and place.
 * [Policy](policy.md) - A rule an organisation has set for itself.
