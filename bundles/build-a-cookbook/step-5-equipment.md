@@ -3,7 +3,7 @@ type: Tutorial
 title: "Step 5, pages for the equipment"
 description: "Add knives, the mortar and machines as concepts, and link them from the recipe."
 tags: [equipment, links, tutorial]
-generated: { by: claude-code/2.1.358, at: "2026-12-28T12:00:00Z" }
+generated: { by: claude-code/2.1.358, at: "2026-12-29T10:45:00Z" }
 ---
 
 At the end of this step the recipe also links its tools, and the cookbook has all its kinds of pages.
@@ -101,6 +101,8 @@ The last line of the cover, `my-cookbook/index.md`, leads there.
 Add the section Equipment to your form from [step 3](step-3-more-recipes.md), so that the next recipe has it from the start.
 
 # How it looks from above
+
+Open the recipe, then **Page details** and **Connections**, and choose **Graph of this page**. The graph takes the place of the text, and **Back to the page** leads back.
 
 ![The graph of the recipe, with its ingredients, its equipment and the maps around it](images/step-5-graph.png)
 
