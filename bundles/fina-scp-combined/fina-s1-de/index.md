@@ -27,7 +27,7 @@ stehen unter der Lizenz Creative Commons Namensnennung 4.0 International
 
 Dieser Ordner enthält die Seiten der Anleitung auf Deutsch. Seiten, die für die Fina S2 gleich sind, stehen nur hier, und der Ordner `fina-s2-de` verweist auf sie.
 
-# Seiten
+# Fina S1 (Deutsch)
 
 * [Über diese Anleitung](about-this-manual.md) - Für wen diese Anleitung geschrieben ist und wie ihre Hinweise aufgebaut sind.
 * [Sicherheit](safety/index.md) - Bestimmungsgemäße Verwendung, Grundlegende Sicherheitshinweise

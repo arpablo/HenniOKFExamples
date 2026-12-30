@@ -29,7 +29,7 @@ International License (CC BY 4.0).
 
 This folder holds the pages of the manual in English. A page that is the same for the Fina S1 stands only once in this bundle, in the folder `fina-s1`, and the lists of this folder link it there.
 
-# Pages
+# Fina S2
 
 * [About this manual](about-this-manual.md) - Who this manual is written for and how its notes are structured.
 * [Safety](safety/index.md) - Intended use, Basic safety instructions
