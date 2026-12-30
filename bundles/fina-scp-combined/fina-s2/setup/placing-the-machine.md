@@ -26,7 +26,7 @@ When you choose the place, pay attention to the following:
 - Do not place the machine under wall cupboards whose underside cannot withstand steam.
 - The socket must be easy to reach so that you can pull out the plug in an emergency.
 
-[Frost damage](../safety/hazards/frost-damage.md "embed")
+[Frost damage](../../fina-s1/safety/hazards/frost-damage.md "embed")
 
 # Connecting the machine
 

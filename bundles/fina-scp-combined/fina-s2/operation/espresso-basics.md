@@ -30,7 +30,7 @@ control it:
 
 Always change only one variable at a time. Start with the grind size,
 because it has the strongest effect. How you judge the result is described
-under [Judging the espresso](judging-the-espresso.md).
+under [Judging the espresso](../../fina-s1/operation/judging-the-espresso.md).
 
 # Recipes to start with
 

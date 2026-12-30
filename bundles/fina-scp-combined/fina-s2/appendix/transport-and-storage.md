@@ -18,7 +18,7 @@ residual water in the two boilers can burst components.
 
 # Preparing the machine for transport
 
-1. Carry out the [daily cleaning](../cleaning-and-care/daily-cleaning.md).
+1. Carry out the [daily cleaning](../../fina-s1/cleaning-and-care/daily-cleaning.md).
 2. Take out the water tank and empty it.
 3. Select **Steam** and let out steam until you can hear the pump running dry. Stop at once.
 4. Switch the machine off, pull out the mains plug and let the machine cool down.

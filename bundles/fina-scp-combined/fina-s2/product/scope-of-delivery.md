@@ -14,7 +14,7 @@ x-okf-scp:
 
 After unpacking, check that all parts are present and undamaged. If a part
 is missing, contact
-[customer service](../appendix/customer-service-and-spare-parts.md).
+[customer service](../../fina-s1/appendix/customer-service-and-spare-parts.md).
 
 ![Top view of the accessories: portafilter, three filter baskets, tamper, milk jug, brush, measuring spoon and test strips](../images/accessories.jpg)
 

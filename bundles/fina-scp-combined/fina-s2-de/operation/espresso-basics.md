@@ -30,7 +30,7 @@ Aromen, Öle und Säuren aus dem Kaffeemehl. Wie viel es löst, heißt
 
 Ändern Sie immer nur eine Größe auf einmal. Beginnen Sie mit dem Mahlgrad,
 denn er wirkt am stärksten. Wie Sie das Ergebnis beurteilen, steht unter
-[Espresso beurteilen](judging-the-espresso.md).
+[Espresso beurteilen](../../fina-s1-de/operation/judging-the-espresso.md).
 
 # Rezepte für den Anfang
 

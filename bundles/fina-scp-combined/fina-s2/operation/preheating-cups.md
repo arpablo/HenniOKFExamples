@@ -34,4 +34,4 @@ the machine on, put the cups on it with the opening facing down. After
 
 **Result:** The cup is preheated.
 
-[Scratches and breakage](../safety/hazards/scratches-and-breakage.md "embed")
+[Scratches and breakage](../../fina-s1/safety/hazards/scratches-and-breakage.md "embed")

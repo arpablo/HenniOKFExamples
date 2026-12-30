@@ -20,9 +20,9 @@ descaled. You can still make about 20 shots, then the machine locks the
 espresso until it has been descaled. The programme descales the brew
 boiler and the steam boiler, takes about 50 minutes and runs on its own. You only have to change the tank twice.
 
-[Irritation from descaler](../safety/hazards/irritation-from-descaler.md "embed")
+[Irritation from descaler](../../fina-s1/safety/hazards/irritation-from-descaler.md "embed")
 
-[Damage from the wrong descaler](../safety/hazards/damage-from-the-wrong-descaler.md "embed")
+[Damage from the wrong descaler](../../fina-s1/safety/hazards/damage-from-the-wrong-descaler.md "embed")
 
 ![The Fina S2 with a filled water tank, a glass jug under the group head and the steam wand, and a bottle of descaler](../images/descaling.jpg)
 

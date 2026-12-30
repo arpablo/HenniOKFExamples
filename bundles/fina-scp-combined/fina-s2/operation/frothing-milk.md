@@ -24,7 +24,7 @@ the milk, then it swirls milk and air into a fine foam.
 - Whole milk with 3.5 % fat gives the creamiest foam. Barista oat drinks are suitable as well.
 - Fill the milk jug at most up to the base of the spout, for a cappuccino about 150 ml.
 
-[Risk of scalding from steam](../safety/hazards/risk-of-scalding-from-steam.md "embed")
+[Risk of scalding from steam](../../fina-s1/safety/hazards/risk-of-scalding-from-steam.md "embed")
 
 # Frothing milk
 
@@ -57,5 +57,5 @@ the milk, then it swirls milk and air into a fine foam.
 *Figure: Cappuccino with latte art*
 
 Clean the steam wand immediately after each frothing, see
-[Daily cleaning](../cleaning-and-care/daily-cleaning.md). Dried-on milk can
+[Daily cleaning](../../fina-s1/cleaning-and-care/daily-cleaning.md). Dried-on milk can
 hardly be removed and blocks the nozzle.

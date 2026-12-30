@@ -19,7 +19,7 @@ Maschine. Bei Frost kann Restwasser in den beiden Kesseln Bauteile sprengen.
 
 # Maschine für den Transport vorbereiten
 
-1. Führen Sie die [tägliche Reinigung](../cleaning-and-care/daily-cleaning.md) durch.
+1. Führen Sie die [tägliche Reinigung](../../fina-s1-de/cleaning-and-care/daily-cleaning.md) durch.
 2. Nehmen Sie den Wassertank heraus und leeren Sie ihn.
 3. Wählen Sie **Dampf** und lassen Sie Dampf ab, bis Sie die Pumpe trocken laufen hören. Stoppen Sie sofort.
 4. Schalten Sie die Maschine aus, ziehen Sie den Netzstecker und lassen Sie die Maschine abkühlen.

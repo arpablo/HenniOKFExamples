@@ -1,5 +1,11 @@
 # Update Log
 
+## 2026-12-30
+* **Update**: this bundle takes the place of its four former bundles, which are removed, and has the title "Portafilter espresso machine Fina (combined)".
+* **Update**: the map "Your first espresso" stands under [Maps](maps/index.md) once for each machine and language. The two of the Fina S1 are the former `first-espresso.md`, moved and with the machine in the title. The two of the Fina S2 are new, as a variant of those, lead to the pages of the Fina S2 and are not reviewed yet.
+* **Update**: the lists of the four folders carry the name of their machine as heading, so the contents tell them apart.
+* **Update**: the links and embeds of the Fina S2 that found no target lead to the shared pages in the folders of the Fina S1. The wording of these pages is unchanged, so they keep their revision and review.
+
 ## 2026-12-15
 * **Update**: Armin Pfarr reviewed every page. Each page with front matter carries `verified: { by: "human:armin-pfarr", at: "2026-12-15T12:00:00Z" }`. The text is unchanged.
 

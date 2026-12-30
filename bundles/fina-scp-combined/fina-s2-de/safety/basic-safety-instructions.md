@@ -21,11 +21,11 @@ Die Fina S2 arbeitet mit Netzspannung, mit Wasser unter einem Druck von bis
 zu 15 bar und mit Dampf von über 120 °C. Lesen Sie deshalb vor dem ersten
 Gebrauch die folgenden Hinweise.
 
-[Lebensgefahr durch Stromschlag](hazards/danger-to-life-from-electric-shock.md "embed")
+[Lebensgefahr durch Stromschlag](../../fina-s1-de/safety/hazards/danger-to-life-from-electric-shock.md "embed")
 
-[Verbrühungsgefahr durch Dampf und heißes Wasser](hazards/risk-of-scalding-from-steam-and-hot-water.md "embed")
+[Verbrühungsgefahr durch Dampf und heißes Wasser](../../fina-s1-de/safety/hazards/risk-of-scalding-from-steam-and-hot-water.md "embed")
 
-[Verbrennungsgefahr an heißen Oberflächen](hazards/risk-of-burns-from-hot-surfaces.md "embed")
+[Verbrennungsgefahr an heißen Oberflächen](../../fina-s1-de/safety/hazards/risk-of-burns-from-hot-surfaces.md "embed")
 
 # Kinder und Personen mit eingeschränkten Fähigkeiten
 

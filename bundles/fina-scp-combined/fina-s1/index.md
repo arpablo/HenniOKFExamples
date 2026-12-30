@@ -19,15 +19,15 @@ Röstereistraße 12\
 Phone: 00000 123456\
 E-mail: service@fina.example
 
-This bundle is the English translation of the German operating manual of
+This folder is the English translation of the German operating manual of
 the Fina S1. The machine, its maker Fina Kaffeetechnik, the addresses and
 every figure in this manual are invented. The texts and images of this
 bundle are licensed under the Creative Commons Attribution 4.0
 International License (CC BY 4.0).
 
-In the bundle `fina-scp-combined` this folder holds the pages of the bundle `fina-s1-scp`. Its pages keep their concept ids and revisions. Pages that are the same for the Fina S2 stand only here, and the folder `fina-s2` links them.
+This folder holds the pages of the manual in English. Pages that are the same for the Fina S2 stand only here, and the folder `fina-s2` links them.
 
-# Pages
+# Fina S1
 
 * [About this manual](about-this-manual.md) - Who this manual is written for and how its notes are structured.
 * [Safety](safety/index.md) - Intended use, Basic safety instructions
@@ -40,4 +40,4 @@ In the bundle `fina-scp-combined` this folder holds the pages of the bundle `fin
 
 # Reading paths
 
-* [Your first espresso](first-espresso.md) - A map of the Structured Concept Profile, the pages for the first cup in reading order
+* [Your first espresso](../maps/fina-s1-first-espresso.md) - A map, the pages for the first cup in reading order

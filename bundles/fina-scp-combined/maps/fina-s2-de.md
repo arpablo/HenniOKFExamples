@@ -1,7 +1,7 @@
 ---
 type: OKF-Map
 title: Bedienungsanleitung der Fina S2
-description: Die Bedienungsanleitung der Fina S2 auf Deutsch, Kapitel für Kapitel, wie das Bundle fina-s2-scp-de sie enthält.
+description: Die Bedienungsanleitung der Fina S2 auf Deutsch, Kapitel für Kapitel.
 tags: [Map, Bedienungsanleitung, Fina S2]
 generated: { by: claude-code/2.1.341, at: "2026-12-10T13:00:00Z" }
 verified: { by: "human:armin-pfarr", at: "2026-12-15T12:00:00Z" }
@@ -11,7 +11,7 @@ x-okf-scp:
   lang: de
 ---
 
-Die Kapitel und Seiten der Bedienungsanleitung der Fina S2, in der Reihenfolge des Bundles `fina-s2-scp-de`. Eine Seite, deren Text für beide Maschinen gleich ist, steht nur einmal in diesem Bundle, im Ordner der Fina S1, und diese Map verweist dorthin.
+Die Kapitel und Seiten der Bedienungsanleitung der Fina S2, in Lesereihenfolge. Eine Seite, deren Text für beide Maschinen gleich ist, steht nur einmal in diesem Bundle, im Ordner der Fina S1, und diese Map verweist dorthin.
 
 * [Über diese Anleitung](../fina-s2-de/about-this-manual.md) - Für wen diese Anleitung geschrieben ist und wie ihre Hinweise aufgebaut sind.
 * [Sicherheit](../fina-s2-de/safety/index.md)

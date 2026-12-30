@@ -24,7 +24,7 @@ once a month with cleaning powder.
 
 *Figure: Backflushing with the blind basket*
 
-[Risk of scalding during backflushing](../safety/hazards/risk-of-scalding-during-backflushing.md "embed")
+[Risk of scalding during backflushing](../../fina-s1/safety/hazards/risk-of-scalding-during-backflushing.md "embed")
 
 # Backflushing with cleaning powder
 

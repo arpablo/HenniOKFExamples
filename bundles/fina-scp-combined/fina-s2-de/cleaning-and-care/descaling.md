@@ -21,9 +21,9 @@ werden. Sie können noch etwa 20 Bezüge machen, dann sperrt die Maschine den
 Espresso, bis sie entkalkt ist. Das Programm entkalkt den Brühkessel und
 den Dampfkessel, dauert etwa 50 Minuten und läuft von selbst. Sie müssen nur zweimal den Tank wechseln.
 
-[Reizung durch Entkalker](../safety/hazards/irritation-from-descaler.md "embed")
+[Reizung durch Entkalker](../../fina-s1-de/safety/hazards/irritation-from-descaler.md "embed")
 
-[Schäden durch falschen Entkalker](../safety/hazards/damage-from-the-wrong-descaler.md "embed")
+[Schäden durch falschen Entkalker](../../fina-s1-de/safety/hazards/damage-from-the-wrong-descaler.md "embed")
 
 ![Die Fina S2 mit gefülltem Wassertank, einer Glaskanne unter Brühgruppe und Dampflanze und einer Flasche Entkalker](../images/descaling.jpg)
 

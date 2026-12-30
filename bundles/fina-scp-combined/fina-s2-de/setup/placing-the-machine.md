@@ -27,7 +27,7 @@ Achten Sie bei der Wahl des Platzes auf Folgendes:
 - Stellen Sie die Maschine nicht unter Hängeschränke, deren Unterseite keinen Dampf verträgt.
 - Die Steckdose muss gut erreichbar sein, damit Sie im Notfall den Stecker ziehen können.
 
-[Frostschäden](../safety/hazards/frost-damage.md "embed")
+[Frostschäden](../../fina-s1-de/safety/hazards/frost-damage.md "embed")
 
 # Maschine anschließen
 

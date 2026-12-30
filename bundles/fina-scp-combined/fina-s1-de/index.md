@@ -19,15 +19,15 @@ Röstereistraße 12\
 Telefon: 00000 123456\
 E-Mail: service@fina.example
 
-Dieses Bundle ist die deutsche Fassung der Bedienungsanleitung der Fina S1.
+Dieser Ordner ist die deutsche Fassung der Bedienungsanleitung der Fina S1.
 Die Maschine, ihr Hersteller Fina Kaffeetechnik, die Adressen und alle
 Zahlen dieser Anleitung sind erfunden. Die Texte und Bilder dieses Bundles
 stehen unter der Lizenz Creative Commons Namensnennung 4.0 International
 (CC BY 4.0).
 
-Im Bundle `fina-scp-combined` enthält dieser Ordner die Seiten des Bundles `fina-s1-scp-de`. Seine Seiten behalten ihre Konzept-ids und Revisionen und tragen die Sprache `de`. Seiten, die für die Fina S2 gleich sind, stehen nur hier, und der Ordner `fina-s2-de` verweist auf sie.
+Dieser Ordner enthält die Seiten der Anleitung auf Deutsch. Seiten, die für die Fina S2 gleich sind, stehen nur hier, und der Ordner `fina-s2-de` verweist auf sie.
 
-# Seiten
+# Fina S1 (Deutsch)
 
 * [Über diese Anleitung](about-this-manual.md) - Für wen diese Anleitung geschrieben ist und wie ihre Hinweise aufgebaut sind.
 * [Sicherheit](safety/index.md) - Bestimmungsgemäße Verwendung, Grundlegende Sicherheitshinweise
@@ -40,4 +40,4 @@ Im Bundle `fina-scp-combined` enthält dieser Ordner die Seiten des Bundles `fin
 
 # Lesepfade
 
-* [Ihr erster Espresso](first-espresso.md) - Eine Map des Structured Concept Profile, die Seiten für die erste Tasse in Lesereihenfolge
+* [Ihr erster Espresso](../maps/fina-s1-first-espresso-de.md) - Eine Map, die Seiten für die erste Tasse in Lesereihenfolge
