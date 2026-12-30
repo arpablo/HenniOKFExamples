@@ -25,7 +25,7 @@ mit Reinigungspulver.
 
 *Abbildung: Rückspülen mit dem Blindsieb*
 
-[Verbrühungsgefahr beim Rückspülen](../safety/hazards/risk-of-scalding-during-backflushing.md "embed")
+[Verbrühungsgefahr beim Rückspülen](../../fina-s1-de/safety/hazards/risk-of-scalding-during-backflushing.md "embed")
 
 # Mit Reinigungspulver rückspülen
 

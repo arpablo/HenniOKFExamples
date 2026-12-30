@@ -33,4 +33,4 @@ Als nicht bestimmungsgemäß gilt insbesondere:
 - der gewerbliche Dauerbetrieb, zum Beispiel in Gaststätten
 - Umbauten an der Maschine und Ersatzteile, die nicht von Fina stammen
 
-[Schäden durch falschen Gebrauch](hazards/damage-from-incorrect-use.md "embed")
+[Schäden durch falschen Gebrauch](../../fina-s1-de/safety/hazards/damage-from-incorrect-use.md "embed")

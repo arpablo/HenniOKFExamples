@@ -1,7 +1,7 @@
 ---
 type: OKF-Map
 title: Operating manual of the Fina S2
-description: The operating manual of the Fina S2 in English, chapter by chapter, as the bundle fina-s2-scp holds it.
+description: The operating manual of the Fina S2 in English, chapter by chapter.
 tags: [map, operating manual, Fina S2]
 generated: { by: claude-code/2.1.341, at: "2026-12-10T13:00:00Z" }
 verified: { by: "human:armin-pfarr", at: "2026-12-15T12:00:00Z" }
@@ -10,7 +10,7 @@ x-okf-scp:
   revision: 1
 ---
 
-The chapters and pages of the operating manual of the Fina S2, in the order of the bundle `fina-s2-scp`. A page whose text is the same for both machines stands only once in this bundle, in the folder of the Fina S1, and this map links it there.
+The chapters and pages of the operating manual of the Fina S2, in reading order. A page whose text is the same for both machines stands only once in this bundle, in the folder of the Fina S1, and this map links it there.
 
 * [About this manual](../fina-s2/about-this-manual.md) - Who this manual is written for and how its notes are structured.
 * [Safety](../fina-s2/safety/index.md)

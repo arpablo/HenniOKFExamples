@@ -15,7 +15,7 @@ x-okf-scp:
 
 Prüfen Sie nach dem Auspacken, ob alle Teile vorhanden und unbeschädigt
 sind. Fehlt ein Teil, wenden Sie sich an den
-[Kundendienst](../appendix/customer-service-and-spare-parts.md).
+[Kundendienst](../../fina-s1-de/appendix/customer-service-and-spare-parts.md).
 
 ![Draufsicht auf das Zubehör: Siebträger, drei Siebe, Tamper, Milchkännchen, Bürste, Messlöffel und Teststreifen](../images/accessories.jpg)
 

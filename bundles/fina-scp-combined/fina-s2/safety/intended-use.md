@@ -32,4 +32,4 @@ The following in particular count as not intended:
 - continuous commercial operation, for example in restaurants
 - modifications to the machine and the use of spare parts that do not come from Fina
 
-[Damage from incorrect use](hazards/damage-from-incorrect-use.md "embed")
+[Damage from incorrect use](../../fina-s1/safety/hazards/damage-from-incorrect-use.md "embed")

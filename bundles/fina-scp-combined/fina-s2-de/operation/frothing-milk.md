@@ -25,7 +25,7 @@ Luft in die Milch, dann verwirbelt sie Milch und Luft zu feinem Schaum.
 - Vollmilch mit 3,5 % Fett ergibt den cremigsten Schaum. Barista-Haferdrinks eignen sich ebenfalls.
 - Füllen Sie das Milchkännchen höchstens bis zum Ansatz der Schnaupe, für einen Cappuccino etwa 150 ml.
 
-[Verbrühungsgefahr durch Dampf](../safety/hazards/risk-of-scalding-from-steam.md "embed")
+[Verbrühungsgefahr durch Dampf](../../fina-s1-de/safety/hazards/risk-of-scalding-from-steam.md "embed")
 
 # Milch aufschäumen
 
@@ -57,7 +57,7 @@ zum Gießen.
 *Abbildung: Cappuccino mit Latte Art*
 
 Reinigen Sie die Dampflanze sofort nach jedem Aufschäumen, siehe
-[Tägliche Reinigung](../cleaning-and-care/daily-cleaning.md). Angetrocknete
+[Tägliche Reinigung](../../fina-s1-de/cleaning-and-care/daily-cleaning.md). Angetrocknete
 Milch lässt sich kaum entfernen und verstopft die Düse.
 
 > **Tipp:** Die Fina S2 hat einen eigenen Dampfkessel. Sie können die Milch aufschäumen, während der Espresso läuft, damit beides zur selben Zeit fertig ist.

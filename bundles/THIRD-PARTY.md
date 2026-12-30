@@ -36,26 +36,15 @@ the manual of a variant of the machine with a steam boiler in place of
 the thermoblock. Its log names the pages that changed in content; the
 photos and signs are those of `fina-s1/`.
 
-The folders `fina-s1-scp/` and `fina-s2-scp/` are copies of `fina-s1/`
-and `fina-s2/`, under the same licence, with the map `x-okf-scp` of the
-OKF Structured Concept Profile added to the front matter, " (SCP)" added
-to the title, a paragraph on the profile in the root `index.md` and an
-entry in the log. Everything else is unchanged.
-
-The folders `fina-s1-scp-de/` and `fina-s2-scp-de/` are German
-translations of `fina-s1-scp/` and `fina-s2-scp/`, under the same licence,
-made for this repository from the English text. Each page keeps the type,
-the concept id, the revision and the relations of its English page, the
-root declares the language `de`, and the images are the same. Pages the
-two manuals share have the same German text in both translations.
-
-The folder `fina-scp-combined/` unites `fina-s1-scp/`, `fina-s2-scp/`,
-`fina-s1-scp-de/` and `fina-s2-scp-de/` under the same licence. Each is a
-folder of it, and a page the two machines share stands only once, in the
-folder of the Fina S1. The texts and images of the pages are unchanged.
-The German pages carry the language `de` in the map `x-okf-scp`. The
-`index.md` files, the four maps in `maps/` and the log were written for
-this repository.
+The folder `fina-scp-combined/` holds the manuals of `fina-s1/` and
+`fina-s2/`, under the same licence, in English and in a German translation
+made for this repository from the English text. The map `x-okf-scp` of the
+OKF Structured Concept Profile is added to the front matter, the safety
+messages are pages of their own, and a page the two machines share stands
+only once, in the folder of the Fina S1. A German page keeps the type, the
+concept id, the revision and the relations of its English page. The
+images are the same. The `index.md` files, the eight maps in `maps/` and
+the log were written for this repository.
 
 ## My Virtual Gallery
 

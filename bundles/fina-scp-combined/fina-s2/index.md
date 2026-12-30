@@ -19,7 +19,7 @@ Röstereistraße 12\
 Phone: 00000 123456\
 E-mail: service@fina.example
 
-This bundle is the operating manual of the Fina S2, a variant of the
+This folder is the operating manual of the Fina S2, a variant of the
 Fina S1. The Fina S2 has a steam boiler in place of the thermoblock of
 the Fina S1, so that it brews espresso and froths milk at the same time;
 everything else is the same as in the Fina S1. The machine, its maker Fina Kaffeetechnik, the addresses and
@@ -27,7 +27,7 @@ every figure in this manual are invented. The texts and images of this
 bundle are licensed under the Creative Commons Attribution 4.0
 International License (CC BY 4.0).
 
-In the bundle `fina-scp-combined` this folder holds the pages of the bundle `fina-s2-scp`. Its pages keep their concept ids and revisions. A page that is the same for the Fina S1 stands only once in this bundle, in the folder `fina-s1`, and the lists of this folder link it there.
+This folder holds the pages of the manual in English. A page that is the same for the Fina S1 stands only once in this bundle, in the folder `fina-s1`, and the lists of this folder link it there.
 
 # Pages
 
@@ -42,4 +42,4 @@ In the bundle `fina-scp-combined` this folder holds the pages of the bundle `fin
 
 # Reading paths
 
-* [Your first espresso](../fina-s1/first-espresso.md) - A map of the Structured Concept Profile, the pages for the first cup in reading order
+* [Your first espresso](../maps/fina-s2-first-espresso.md) - A map, the pages for the first cup in reading order

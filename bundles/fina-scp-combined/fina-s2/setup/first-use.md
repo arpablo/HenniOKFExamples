@@ -20,7 +20,7 @@ production. Allow about 15 minutes.
 
 # Filling and rinsing the machine
 
-1. Fill the [water tank](filling-the-water-tank.md) up to the MAX mark.
+1. Fill the [water tank](../../fina-s1/setup/filling-the-water-tank.md) up to the MAX mark.
 
    ![Filling the water tank](../images/water-tank.jpg)
 
@@ -34,7 +34,7 @@ production. Allow about 15 minutes.
 
    Wait until the display shows **Language**. Select your language with the rotary knob and press it.
 
-5. Set the [water hardness](determining-the-water-hardness.md) and confirm by pressing.
+5. Set the [water hardness](../../fina-s1/setup/determining-the-water-hardness.md) and confirm by pressing.
 
 6. Wait until the ring on the display is closed.
 
@@ -50,4 +50,4 @@ production. Allow about 15 minutes.
 
 **Result:** The machine is rinsed and ready for the first espresso.
 
-[Risk of scalding during rinsing](../safety/hazards/risk-of-scalding-during-rinsing.md "embed")
+[Risk of scalding during rinsing](../../fina-s1/safety/hazards/risk-of-scalding-during-rinsing.md "embed")

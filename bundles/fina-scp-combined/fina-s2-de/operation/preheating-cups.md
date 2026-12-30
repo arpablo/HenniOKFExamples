@@ -35,4 +35,4 @@ Nach 20 Minuten sind sie gut vorgewärmt.
 
 **Ergebnis:** Die Tasse ist vorgewärmt.
 
-[Kratzer und Bruch](../safety/hazards/scratches-and-breakage.md "embed")
+[Kratzer und Bruch](../../fina-s1-de/safety/hazards/scratches-and-breakage.md "embed")

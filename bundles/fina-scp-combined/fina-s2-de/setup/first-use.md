@@ -21,7 +21,7 @@ aus der Fertigung zu entfernen. Rechnen Sie mit etwa 15 Minuten.
 
 # Maschine füllen und spülen
 
-1. Füllen Sie den [Wassertank](filling-the-water-tank.md) bis zur Markierung MAX.
+1. Füllen Sie den [Wassertank](../../fina-s1-de/setup/filling-the-water-tank.md) bis zur Markierung MAX.
 
    ![Wassertank füllen](../images/water-tank.jpg)
 
@@ -35,7 +35,7 @@ aus der Fertigung zu entfernen. Rechnen Sie mit etwa 15 Minuten.
 
    Warten Sie, bis das Display **Sprache** zeigt. Wählen Sie Ihre Sprache mit dem Drehknopf und drücken Sie ihn.
 
-5. Stellen Sie die [Wasserhärte](determining-the-water-hardness.md) ein und bestätigen Sie mit Drücken.
+5. Stellen Sie die [Wasserhärte](../../fina-s1-de/setup/determining-the-water-hardness.md) ein und bestätigen Sie mit Drücken.
 
 6. Warten Sie, bis der Ring im Display geschlossen ist.
 
@@ -51,4 +51,4 @@ aus der Fertigung zu entfernen. Rechnen Sie mit etwa 15 Minuten.
 
 **Ergebnis:** Die Maschine ist gespült und bereit für den ersten Espresso.
 
-[Verbrühungsgefahr beim Spülen](../safety/hazards/risk-of-scalding-during-rinsing.md "embed")
+[Verbrühungsgefahr beim Spülen](../../fina-s1-de/safety/hazards/risk-of-scalding-during-rinsing.md "embed")
