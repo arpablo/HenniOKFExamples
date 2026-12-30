@@ -19,7 +19,7 @@ which says what the columns mean.
 
 | Folder | Content |
 | --- | --- |
-| `CSV/software-list/` | the software list of an invented company with 26 tools. It says what each tool is for, who looks after it, when it was last reviewed and what replaced it |
+| `CSV/software-list/` | the software list of an invented company with 26 tools. It says what each tool is for, who looks after it, when it last changed and was last reviewed, and what replaced it |
 
 Run this in a clone of the
 [OKF Viewer](https://github.com/arpablo/HenniOKFMono) to turn the list into
@@ -29,5 +29,9 @@ a bundle.
 npm run csv -- publish --source <path>/other/CSV/software-list --target <empty-folder>
 ```
 
+A review counts only when it is not older than the last change of its row. The
+rows for Zoom, Mailchimp and BambooHR changed after their review, so the viewer
+no longer shows them as reviewed.
+
 The products in the list exist. The company, its people, the dates of the
-reviews and the notes on the use are invented.
+changes and reviews and the notes on the use are invented.
