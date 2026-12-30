@@ -27,7 +27,7 @@
       "groupBy": "owner"
     }
   ],
-  "modified": ["last_reviewed"],
+  "modified": ["last_changed"],
   "provenance": {
     "author": "team:it",
     "actors": {
