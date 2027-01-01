@@ -64,3 +64,8 @@ AI image generator, and the screenshots show the OKF Viewer.
 
 The folder `my-vocabulary/` was written for this repository and is licensed
 under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+## The rules
+
+The folder `cookbook-rules/` was written for this repository and is licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
