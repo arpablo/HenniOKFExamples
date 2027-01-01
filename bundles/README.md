@@ -17,6 +17,7 @@ and are conformant.
 | `my-virtual-gallery/` | "My Virtual Gallery": the most famous paintings since 1500 with their painters, styles and museums, six pages on the art market and two maps, a history of painting and paintings as investments | texts CC BY 4.0, each image its own licence (`image-credits.md` in the bundle) |
 | `my-cookbook/` | "My Cookbook": twenty recipes from twelve countries, a page for each of the 76 ingredients and 26 kitchen tools, and nine maps, such as recipes by origin, by season and by time, and a path to a first carbonara | CC BY 4.0 |
 | `my-vocabulary/` | "My Vocabulary": what the types and tags of these bundles mean and which other names they have, 27 types and 76 tags, to be chosen as the shared vocabulary of a library | CC BY 4.0 |
+| `cookbook-rules/` | "Cookbook Rules": five rules for recipes and ingredients in pages of the type `OKF-Rule`, made for "My Cookbook", to be chosen as the shared rules of a library | CC BY 4.0 |
 | `build-a-cookbook/` | "Build a cookbook": a tutorial that explains OKF and what it gives its readers, builds such a bundle in seven steps with one recipe as its example, and has a map as the path through it | CC BY 4.0 |
 
 Where they come from and what was changed is in
